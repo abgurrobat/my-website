@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: auto;
+
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.table {
+  margin: 20px;
+  padding: 10px;
+
+  border-width: 4px;
+  border-top-color: rgb(36, 99, 138);
+  border-bottom-color: rgb(80, 174, 215);
+
+  border-style: solid dotted solid groove;
+}
+
+h2, ul, li {
+  margin: 18px;
+  padding: 1px;
+}
+

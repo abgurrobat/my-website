@@ -1,0 +1,106 @@
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap');
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Montserrat";
+  }
+
+  body {
+    height: 100vh;
+    width: 100%;
+
+    background: linear-gradient(90deg, #ffffff 0%, #b45681 100%);
+    background-attachment: fixed;
+  }
+
+  header {
+    background-color: #B53471;
+    width: 100%;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Allows items to wrap instead of overlapping */
+    gap: 20px;
+    position: fixed;
+  }
+
+  .logo {
+    font-size: 30px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+
+  .nav_links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px; /* Replaces manual margins for better spacing */
+}
+
+  li a {
+    color: white;
+    font-size: 18px;
+    margin-right: 25px;
+  }
+
+  li a:hover {
+    color: black;
+  }
+
+  button {
+    width: 90px;
+    margin-left: 20px;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: #FDA7DF;
+  }
+
+  .about-container {
+    min-height: calc(100vh - 80px); /* Fills the rest of the screen */
+    display: flex;
+    flex-wrap: wrap;
+    align-items:center;
+    justify-content:flex-start;
+
+    background-color: transparent;
+    padding: 20px 5%;
+    
+  }
+
+  .my-profile img {
+    width: 100%;
+    max-width: 250px;
+    display: block;
+    border-radius: 8px;
+  }
+
+  .my-information {
+    padding: 40px;
+    background-color: transparent;
+    max-width: 500px;
+
+    margin-left: 20px;
+}
+
+  h2 {
+      font-size: 50px;
+    }
+    h2, p {
+      text-align: left;
+      color: black;
+    }
+    
+
